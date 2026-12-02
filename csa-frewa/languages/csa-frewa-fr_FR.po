@@ -1,0 +1,1106 @@
+# French translation of FreWA.
+msgid ""
+msgstr ""
+"Project-Id-Version: FreWA 1.1.0\n"
+"Language-Team: Citizen Science Africa\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: csa-frewa\n"
+
+#: csa-frewa.php:40
+msgid "FreWA reviewer"
+msgstr "Validateur FreWA"
+
+#: csa-frewa.php:156 includes/class-frewa-admin.php:35
+msgid "Settings"
+msgstr "Réglages"
+
+#: includes/class-frewa-admin.php:31 includes/class-frewa-admin.php:74
+msgid "FreWA observations"
+msgstr "Observations FreWA"
+
+#: includes/class-frewa-admin.php:32 includes/class-frewa-admin.php:32
+msgid "Observations"
+msgstr "Observations"
+
+#: includes/class-frewa-admin.php:33 includes/class-frewa-admin.php:33
+#: includes/class-frewa-admin.php:75 includes/class-frewa-admin.php:143
+#: includes/class-frewa-admin.php:205
+msgid "Add observation"
+msgstr "Ajouter une observation"
+
+#: includes/class-frewa-admin.php:34 includes/class-frewa-admin.php:34
+#: includes/class-frewa-admin.php:261
+msgid "Import and export"
+msgstr "Import et export"
+
+#: includes/class-frewa-admin.php:35 includes/class-frewa-admin.php:311
+msgid "FreWA settings"
+msgstr "Réglages FreWA"
+
+#: includes/class-frewa-admin.php:48
+msgid "Review saved."
+msgstr "Validation enregistrée."
+
+#: includes/class-frewa-admin.php:49
+msgid "Observation saved."
+msgstr "Observation enregistrée."
+
+#: includes/class-frewa-admin.php:50
+msgid "Observation deleted."
+msgstr "Observation supprimée."
+
+#: includes/class-frewa-admin.php:51
+msgid "Settings saved."
+msgstr "Réglages enregistrés."
+
+#: includes/class-frewa-admin.php:52
+msgid "Campaign records imported."
+msgstr "Données des campagnes importées."
+
+#: includes/class-frewa-admin.php:53
+msgid "Bulk action applied."
+msgstr "Action groupée appliquée."
+
+#: includes/class-frewa-admin.php:77
+msgid ""
+"Only validated observations are public. Check each pending record against "
+"the photo, the location and the kit classes before validating."
+msgstr ""
+"Seules les observations validées sont publiques. Vérifiez la photo, la "
+"localisation et les classes du kit de chaque observation en attente avant de"
+" la valider."
+
+#: includes/class-frewa-admin.php:77
+msgid "Open mode: pending observations are public with an \"Unverified\" label."
+msgstr ""
+"Mode ouvert : les observations en attente sont publiques, avec la mention "
+"« Non vérifiée »."
+
+#: includes/class-frewa-admin.php:83 includes/class-frewa-shortcodes.php:217
+msgid "Search"
+msgstr "Rechercher"
+
+#: includes/class-frewa-admin.php:90 includes/class-frewa-admin.php:120
+#: includes/class-frewa-admin.php:218 includes/class-frewa-admin.php:282
+#: includes/class-frewa-admin.php:292 includes/class-frewa-admin.php:357
+msgid "Not allowed."
+msgstr "Action non autorisée."
+
+#: includes/class-frewa-admin.php:134 includes/class-frewa-rest.php:157
+#: includes/class-frewa-rest.php:219 includes/class-frewa-rest.php:223
+msgid "Observation not found."
+msgstr "Observation introuvable."
+
+#: includes/class-frewa-admin.php:143
+#, php-format
+msgid "Observation %d"
+msgstr "Observation %d"
+
+#: includes/class-frewa-admin.php:156
+msgid "Review"
+msgstr "Validation"
+
+#: includes/class-frewa-admin.php:162
+msgid "Review note (internal)"
+msgstr "Note de validation (interne)"
+
+#: includes/class-frewa-admin.php:163
+#, php-format
+msgid "Source: %1$s. Received: %2$s UTC."
+msgstr "Source : %1$s. Reçue le : %2$s UTC."
+
+#: includes/class-frewa-admin.php:168
+msgid "Check the location on OpenStreetMap"
+msgstr "Vérifier la localisation sur OpenStreetMap"
+
+#: includes/class-frewa-admin.php:205 includes/class-frewa-shortcodes.php:282
+msgid "Save observation"
+msgstr "Enregistrer l'observation"
+
+#: includes/class-frewa-admin.php:209
+msgid "Delete this observation permanently?"
+msgstr "Supprimer définitivement cette observation ?"
+
+#: includes/class-frewa-admin.php:209 includes/class-frewa-admin.php:475
+msgid "Delete permanently"
+msgstr "Supprimer définitivement"
+
+#: includes/class-frewa-admin.php:248
+msgid "Pending"
+msgstr "En attente"
+
+#: includes/class-frewa-admin.php:249
+msgid "Validated"
+msgstr "Validée"
+
+#: includes/class-frewa-admin.php:250
+msgid "Rejected"
+msgstr "Rejetée"
+
+#: includes/class-frewa-admin.php:263
+msgid "Export"
+msgstr "Export"
+
+#: includes/class-frewa-admin.php:264
+msgid ""
+"All records, every status, with review columns. For the public file, use the"
+" Download CSV link on the records page."
+msgstr ""
+"Toutes les observations, quel que soit leur statut, avec les colonnes de "
+"validation. Pour le fichier public, utilisez le lien « Télécharger le CSV » "
+"de la page des données."
+
+#: includes/class-frewa-admin.php:265
+msgid "Download full CSV"
+msgstr "Télécharger le CSV complet"
+
+#: includes/class-frewa-admin.php:267
+msgid "CSA campaigns, October and November 2026"
+msgstr "Campagnes CSA, octobre et novembre 2026"
+
+#: includes/class-frewa-admin.php:268
+msgid ""
+"Imports the five FreshWater Watch campaigns on the Ntahangwa, Lake "
+"Tanganyika at Gatumba and the Rusizi as validated records. Running it again "
+"skips records already present."
+msgstr ""
+"Importe comme observations validées les cinq campagnes FreshWater Watch sur "
+"la Ntahangwa, le lac Tanganyika à Gatumba et la Rusizi. Une nouvelle "
+"importation ignore les observations déjà présentes."
+
+#: includes/class-frewa-admin.php:270
+msgid "Already imported."
+msgstr "Déjà importées."
+
+#: includes/class-frewa-admin.php:275
+msgid "Import CSA campaigns"
+msgstr "Importer les campagnes CSA"
+
+#: includes/class-frewa-admin.php:316
+msgid "Publication"
+msgstr "Publication"
+
+#: includes/class-frewa-admin.php:317
+msgid "Moderated: only validated records are public"
+msgstr "Modérée : seules les observations validées sont publiques"
+
+#: includes/class-frewa-admin.php:318
+msgid ""
+"Open: new records are public at once, labelled \"Unverified\", until a "
+"reviewer validates them (default)"
+msgstr ""
+"Ouverte : les nouvelles observations sont publiques immédiatement, avec la "
+"mention « Non vérifiée », jusqu'à leur validation (par défaut)"
+
+#: includes/class-frewa-admin.php:321
+msgid "Accepted area"
+msgstr "Zone acceptée"
+
+#: includes/class-frewa-admin.php:322
+msgid "South"
+msgstr "Sud"
+
+#: includes/class-frewa-admin.php:322
+msgid "West"
+msgstr "Ouest"
+
+#: includes/class-frewa-admin.php:322
+msgid "North"
+msgstr "Nord"
+
+#: includes/class-frewa-admin.php:322
+msgid "East"
+msgstr "Est"
+
+#: includes/class-frewa-admin.php:325
+msgid ""
+"Decimal degrees. Submissions outside this box are refused. The default is a "
+"box around Africa and its islands, from Cape Verde to Mauritius; as a box it"
+" also takes in southern Europe and Arabia."
+msgstr ""
+"Degrés décimaux. Les observations situées hors de ce rectangle sont "
+"refusées. Par défaut, le rectangle couvre l'Afrique et ses îles, du Cap-Vert"
+" à Maurice ; il inclut donc aussi le sud de l'Europe et la péninsule "
+"Arabique."
+
+#: includes/class-frewa-admin.php:327
+msgid "Map start view"
+msgstr "Vue initiale de la carte"
+
+#: includes/class-frewa-admin.php:328 includes/schema.php:73
+msgid "Latitude"
+msgstr "Latitude"
+
+#: includes/class-frewa-admin.php:329 includes/schema.php:82
+msgid "Longitude"
+msgstr "Longitude"
+
+#: includes/class-frewa-admin.php:330
+msgid "Zoom"
+msgstr "Zoom"
+
+#: includes/class-frewa-admin.php:332
+msgid "Submissions per hour per network"
+msgstr "Envois par heure et par réseau"
+
+#: includes/class-frewa-admin.php:332
+msgid "A school group on one connection may need more. 0 turns the limit off."
+msgstr ""
+"Une classe partageant une seule connexion peut en avoir besoin de davantage."
+" 0 désactive la limite."
+
+#: includes/class-frewa-admin.php:334
+msgid "Extra addresses for the daily pending digest"
+msgstr "Adresses supplémentaires pour le récapitulatif quotidien"
+
+#: includes/class-frewa-admin.php:334
+msgid ""
+"Comma-separated. Administrators and users with the FreWA reviewer role "
+"receive it already."
+msgstr ""
+"Séparées par des virgules. Les administrateurs et les utilisateurs ayant le "
+"rôle de validateur FreWA le reçoivent déjà."
+
+#: includes/class-frewa-admin.php:336
+msgid "Licence"
+msgstr "Licence"
+
+#: includes/class-frewa-admin.php:337
+msgid "Citation"
+msgstr "Citation"
+
+#: includes/class-frewa-admin.php:339
+msgid "Uninstall"
+msgstr "Désinstallation"
+
+#: includes/class-frewa-admin.php:339
+msgid "Delete all observations and photos when the plugin is deleted"
+msgstr ""
+"Supprimer toutes les observations et photos à la suppression de l'extension"
+
+#: includes/class-frewa-admin.php:345
+msgid "Shortcodes"
+msgstr "Codes courts"
+
+#: includes/class-frewa-admin.php:346
+msgid "observation form with offline outbox"
+msgstr "formulaire d'observation avec envoi différé hors ligne"
+
+#: includes/class-frewa-admin.php:347
+msgid "public map"
+msgstr "carte publique"
+
+#: includes/class-frewa-admin.php:348
+msgid "records table and CSV download"
+msgstr "tableau des données et téléchargement CSV"
+
+#: includes/class-frewa-admin.php:349
+msgid "headline figures"
+msgstr "chiffres clés"
+
+#: includes/class-frewa-admin.php:350
+msgid "latest observations as cards"
+msgstr "dernières observations sous forme de cartes"
+
+#: includes/class-frewa-admin.php:408
+msgid "FreWA: %d observation awaiting review"
+msgid_plural "FreWA: %d observations awaiting review"
+msgstr[0] "FreWA : %d observation en attente de validation"
+msgstr[1] "FreWA : %d observations en attente de validation"
+
+#: includes/class-frewa-admin.php:441 includes/class-frewa-shortcodes.php:219
+msgid "All"
+msgstr "Toutes"
+
+#: includes/class-frewa-admin.php:451 includes/class-frewa-shortcodes.php:234
+#: includes/schema.php:39
+msgid "Site"
+msgstr "Site"
+
+#: includes/class-frewa-admin.php:452 includes/class-frewa-shortcodes.php:233
+#: includes/schema.php:115
+msgid "Date"
+msgstr "Date"
+
+#: includes/class-frewa-admin.php:453 includes/class-frewa-shortcodes.php:218
+msgid "Water body"
+msgstr "Plan d'eau"
+
+#: includes/class-frewa-admin.php:454
+msgid "Nitrate / phosphate, mg/l"
+msgstr "Nitrate / phosphate, mg/l"
+
+#: includes/class-frewa-admin.php:455 includes/schema.php:68
+msgid "Location"
+msgstr "Localisation"
+
+#: includes/class-frewa-admin.php:456 includes/class-frewa-shortcodes.php:109
+msgid "Photo"
+msgstr "Photo"
+
+#: includes/class-frewa-admin.php:457
+msgid "Status"
+msgstr "Statut"
+
+#: includes/class-frewa-admin.php:458
+msgid "Received (UTC)"
+msgstr "Reçue (UTC)"
+
+#: includes/class-frewa-admin.php:472 includes/class-frewa-admin.php:541
+msgid "Validate"
+msgstr "Valider"
+
+#: includes/class-frewa-admin.php:473 includes/class-frewa-admin.php:541
+msgid "Reject"
+msgstr "Rejeter"
+
+#: includes/class-frewa-admin.php:474
+msgid "Return to pending"
+msgstr "Remettre en attente"
+
+#: includes/class-frewa-admin.php:501
+#, php-format
+msgid "Bulk action applied to %d observations."
+msgstr "Action groupée appliquée à %d observations."
+
+#: includes/class-frewa-admin.php:531
+msgid "No observations here."
+msgstr "Aucune observation ici."
+
+#: includes/class-frewa-admin.php:540
+msgid "Open"
+msgstr "Ouvrir"
+
+#: includes/class-frewa-rest.php:160
+msgid ""
+"Only the device that submitted this observation, or a reviewer, can change "
+"it."
+msgstr ""
+"Seul l'appareil qui a envoyé cette observation, ou un validateur, peut la "
+"modifier."
+
+#: includes/class-frewa-rest.php:163
+msgid ""
+"This observation has been reviewed and can no longer be changed from the "
+"device. Please contact CSA."
+msgstr ""
+"Cette observation a été examinée et ne peut plus être modifiée depuis "
+"l'appareil. Veuillez contacter CSA."
+
+#: includes/class-frewa-rest.php:231 includes/class-frewa-rest.php:294
+msgid "Expected a JSON body."
+msgstr "Corps JSON attendu."
+
+#: includes/class-frewa-rest.php:236
+msgid "Submission rejected."
+msgstr "Envoi refusé."
+
+#: includes/class-frewa-rest.php:242
+msgid "Missing or invalid client_id."
+msgstr "client_id manquant ou invalide."
+
+#: includes/class-frewa-rest.php:245
+msgid "Missing or invalid edit token."
+msgstr "Jeton de modification manquant ou invalide."
+
+#: includes/class-frewa-rest.php:256
+msgid "This client_id is already in use."
+msgstr "Ce client_id est déjà utilisé."
+
+#: includes/class-frewa-rest.php:260
+msgid ""
+"Too many submissions from this network in the past hour. Your observation is"
+" kept on this device and will be sent later."
+msgstr ""
+"Trop d'envois depuis ce réseau au cours de la dernière heure. Votre "
+"observation est conservée sur cet appareil et sera envoyée plus tard."
+
+#: includes/class-frewa-rest.php:280
+msgid "The observation could not be saved. Please try again later."
+msgstr ""
+"L'observation n'a pas pu être enregistrée. Veuillez réessayer plus tard."
+
+#: includes/class-frewa-rest.php:329
+msgid "Too many uploads from this network in the past hour."
+msgstr "Trop d'envois depuis ce réseau au cours de la dernière heure."
+
+#: includes/class-frewa-rest.php:334
+msgid "No photo received."
+msgstr "Aucune photo reçue."
+
+#: includes/class-frewa-rest.php:338
+msgid "The photo is larger than 8 MB."
+msgstr "La photo dépasse 8 Mo."
+
+#: includes/class-frewa-rest.php:342
+msgid "The file is not a JPEG, PNG or WebP image."
+msgstr "Le fichier n'est pas une image JPEG, PNG ou WebP."
+
+#: includes/class-frewa-rest.php:372
+#, php-format
+msgid "FreWA observation %d"
+msgstr "Observation FreWA %d"
+
+#: includes/class-frewa-rest.php:378
+msgid "The photo could not be stored."
+msgstr "La photo n'a pas pu être enregistrée."
+
+#: includes/class-frewa-rest.php:398
+msgid "The server cannot process images (GD missing)."
+msgstr "Le serveur ne peut pas traiter les images (GD absent)."
+
+#: includes/class-frewa-rest.php:402
+msgid "The image could not be read."
+msgstr "L'image n'a pas pu être lue."
+
+#: includes/class-frewa-shortcodes.php:78
+msgid "No observations yet."
+msgstr "Aucune observation pour le moment."
+
+#: includes/class-frewa-shortcodes.php:79
+msgid ""
+"Observations could not be loaded. Check your connection and reload the page."
+msgstr ""
+"Les observations n'ont pas pu être chargées. Vérifiez votre connexion et "
+"rechargez la page."
+
+#: includes/class-frewa-shortcodes.php:80 includes/schema.php:269
+msgid "Phosphate (PO4-P), mg/l"
+msgstr "Phosphate (PO4-P), mg/l"
+
+#: includes/class-frewa-shortcodes.php:81
+msgid "not measured"
+msgstr "non mesuré"
+
+#: includes/class-frewa-shortcodes.php:82
+msgid "Unverified"
+msgstr "Non vérifiée"
+
+#: includes/class-frewa-shortcodes.php:83
+#: includes/class-frewa-shortcodes.php:237
+msgid "Details"
+msgstr "Détails"
+
+#: includes/class-frewa-shortcodes.php:84
+msgid "The base map could not load. Points are shown without it."
+msgstr ""
+"Le fond de carte n'a pas pu se charger. Les points sont affichés sans lui."
+
+#: includes/class-frewa-shortcodes.php:85
+msgid "Saved on this device."
+msgstr "Enregistrée sur cet appareil."
+
+#: includes/class-frewa-shortcodes.php:86
+msgid "Waiting to upload"
+msgstr "En attente d'envoi"
+
+#: includes/class-frewa-shortcodes.php:87
+msgid "Uploading…"
+msgstr "Envoi en cours…"
+
+#: includes/class-frewa-shortcodes.php:88
+msgid "Uploaded, awaiting review"
+msgstr "Envoyée, en attente de validation"
+
+#: includes/class-frewa-shortcodes.php:89
+msgid "Uploaded"
+msgstr "Envoyée"
+
+#: includes/class-frewa-shortcodes.php:90
+msgid "Validated, on the map"
+msgstr "Validée, sur la carte"
+
+#: includes/class-frewa-shortcodes.php:91
+msgid "Not accepted by the reviewer"
+msgstr "Refusée par le validateur"
+
+#: includes/class-frewa-shortcodes.php:92
+msgid "Needs correcting"
+msgstr "À corriger"
+
+#: includes/class-frewa-shortcodes.php:93
+msgid ""
+"You are offline. Observations will upload when the connection returns and "
+"this page is open."
+msgstr ""
+"Vous êtes hors ligne. Les observations seront envoyées au retour de la "
+"connexion, tant que cette page est ouverte."
+
+#: includes/class-frewa-shortcodes.php:94
+msgid "Online"
+msgstr "En ligne"
+
+#: includes/class-frewa-shortcodes.php:95
+msgid "Finding your location…"
+msgstr "Recherche de votre position…"
+
+#: includes/class-frewa-shortcodes.php:96
+msgid ""
+"Location not available. Pick the point on the map or type the coordinates."
+msgstr ""
+"Position indisponible. Choisissez le point sur la carte ou saisissez les "
+"coordonnées."
+
+#: includes/class-frewa-shortcodes.php:97
+#, php-format
+msgid "Accuracy about %s m"
+msgstr "Précision d'environ %s m"
+
+#: includes/class-frewa-shortcodes.php:98
+msgid "Please correct the highlighted answers."
+msgstr "Veuillez corriger les réponses signalées."
+
+#: includes/class-frewa-shortcodes.php:99
+msgid ""
+"Remove this observation from this device? If it has been uploaded and is "
+"still pending, it will also be deleted from the platform."
+msgstr ""
+"Retirer cette observation de cet appareil ? Si elle a été envoyée et est "
+"encore en attente, elle sera aussi supprimée de la plateforme."
+
+#: includes/class-frewa-shortcodes.php:100
+msgid "Remove"
+msgstr "Retirer"
+
+#: includes/class-frewa-shortcodes.php:101
+msgid "Correct"
+msgstr "Corriger"
+
+#: includes/class-frewa-shortcodes.php:102
+msgid "No observations saved on this device yet."
+msgstr "Aucune observation enregistrée sur cet appareil pour le moment."
+
+#: includes/class-frewa-shortcodes.php:103
+msgid ""
+"This browser cannot store observations offline. Submit while connected."
+msgstr ""
+"Ce navigateur ne peut pas conserver les observations hors ligne. Envoyez-les"
+" une fois connecté."
+
+#: includes/class-frewa-shortcodes.php:104
+#, php-format
+msgid "%s records"
+msgstr "%s observations"
+
+#: includes/class-frewa-shortcodes.php:105
+msgid "Previous"
+msgstr "Précédent"
+
+#: includes/class-frewa-shortcodes.php:106
+msgid "Next"
+msgstr "Suivant"
+
+#: includes/class-frewa-shortcodes.php:107
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "Page %1$s sur %2$s"
+
+#: includes/class-frewa-shortcodes.php:108
+#: includes/class-frewa-shortcodes.php:197
+msgid "none yet"
+msgstr "aucune pour le moment"
+
+#: includes/class-frewa-shortcodes.php:110
+msgid "This point is outside the area the platform covers."
+msgstr "Ce point est hors de la zone couverte par la plateforme."
+
+#: includes/class-frewa-shortcodes.php:159
+msgid "Language"
+msgstr "Langue"
+
+#: includes/class-frewa-shortcodes.php:184
+msgid "Map of freshwater observations"
+msgstr "Carte des observations d'eau douce"
+
+#: includes/class-frewa-shortcodes.php:194
+msgid "observations"
+msgstr "observations"
+
+#: includes/class-frewa-shortcodes.php:195
+msgid "sites"
+msgstr "sites"
+
+#: includes/class-frewa-shortcodes.php:196
+msgid "participations"
+msgstr "participations"
+
+#: includes/class-frewa-shortcodes.php:197
+msgid "latest observation"
+msgstr "dernière observation"
+
+#: includes/class-frewa-shortcodes.php:217
+msgid "Site, group or notes"
+msgstr "Site, groupe ou notes"
+
+#: includes/class-frewa-shortcodes.php:225
+msgid "From"
+msgstr "Du"
+
+#: includes/class-frewa-shortcodes.php:226
+msgid "To"
+msgstr "Au"
+
+#: includes/class-frewa-shortcodes.php:227
+msgid "Download CSV"
+msgstr "Télécharger le CSV"
+
+#: includes/class-frewa-shortcodes.php:235
+msgid "Nitrate, mg/l"
+msgstr "Nitrate, mg/l"
+
+#: includes/class-frewa-shortcodes.php:236
+msgid "Phosphate, mg/l"
+msgstr "Phosphate, mg/l"
+
+#: includes/class-frewa-shortcodes.php:242
+msgid "Records pages"
+msgstr "Pages des données"
+
+#: includes/class-frewa-shortcodes.php:243
+#, php-format
+msgid ""
+"Records are published under %s. Please cite Citizen Science Africa when you "
+"reuse them."
+msgstr ""
+"Les données sont publiées sous %s. Merci de citer Citizen Science Africa "
+"lorsque vous les réutilisez."
+
+#: includes/class-frewa-shortcodes.php:266
+msgid "Use my current location"
+msgstr "Utiliser ma position actuelle"
+
+#: includes/class-frewa-shortcodes.php:269
+msgid "Tap the map to set the location"
+msgstr "Touchez la carte pour indiquer la position"
+
+#: includes/class-frewa-shortcodes.php:270
+msgid "Or tap the map to place the point. You can drag the marker."
+msgstr ""
+"Ou touchez la carte pour placer le point. Vous pouvez déplacer le marqueur."
+
+#: includes/class-frewa-shortcodes.php:279
+msgid "Leave this empty"
+msgstr "Laissez ce champ vide"
+
+#: includes/class-frewa-shortcodes.php:280
+msgid ""
+"Stay safe at the water: work in pairs, keep away from steep or slippery "
+"banks and fast water, and wash your hands after sampling."
+msgstr ""
+"Restez prudents au bord de l'eau : travaillez à deux, évitez les berges "
+"raides ou glissantes et les courants rapides, et lavez-vous les mains après "
+"le prélèvement."
+
+#: includes/class-frewa-shortcodes.php:283
+msgid ""
+"Observations are saved on your phone first and uploaded when you are online."
+" A CSA reviewer checks each one before it appears on the public map."
+msgstr ""
+"Les observations sont d'abord enregistrées sur votre téléphone, puis "
+"envoyées dès que vous êtes en ligne. Un validateur de CSA vérifie chacune "
+"avant qu'elle n'apparaisse sur la carte publique."
+
+#: includes/class-frewa-shortcodes.php:283
+msgid ""
+"Observations are saved on your phone first and uploaded when you are online."
+" They appear on the public map at once, marked \"Unverified\" until a CSA "
+"reviewer has checked them."
+msgstr ""
+"Les observations sont d'abord enregistrées sur votre téléphone, puis "
+"envoyées dès que vous êtes en ligne. Elles apparaissent aussitôt sur la "
+"carte publique, avec la mention « Non vérifiée » jusqu'à leur vérification "
+"par CSA."
+
+#: includes/class-frewa-shortcodes.php:286
+msgid "Observations on this device"
+msgstr "Observations sur cet appareil"
+
+#: includes/class-frewa-shortcodes.php:288
+msgid "Upload now"
+msgstr "Envoyer maintenant"
+
+#: includes/class-frewa-shortcodes.php:335
+msgid "Choose…"
+msgstr "Choisir…"
+
+#: includes/class-frewa-shortcodes.php:350
+msgid "Remove photo"
+msgstr "Retirer la photo"
+
+#: includes/functions.php:82 includes/functions.php:161
+#, php-format
+msgid "%s is required."
+msgstr "%s : réponse obligatoire."
+
+#: includes/functions.php:96
+#, php-format
+msgid "%1$s must be %2$d characters or fewer."
+msgstr "%1$s : %2$d caractères au maximum."
+
+#: includes/functions.php:105
+#, php-format
+msgid "%s must be a number."
+msgstr "%s : un nombre est attendu."
+
+#: includes/functions.php:111
+#, php-format
+msgid "%s is out of range."
+msgstr "%s : valeur hors limites."
+
+#: includes/functions.php:120
+msgid "Date must be in the form YYYY-MM-DD."
+msgstr "La date doit être au format AAAA-MM-JJ."
+
+#: includes/functions.php:125
+msgid "Date cannot be in the future."
+msgstr "La date ne peut pas être dans le futur."
+
+#: includes/functions.php:129
+msgid "Date is too far in the past."
+msgstr "La date est trop ancienne."
+
+#: includes/functions.php:137
+msgid "Time must be in the form HH:MM."
+msgstr "L'heure doit être au format HH:MM."
+
+#: includes/functions.php:147
+#, php-format
+msgid "%s has a value that is not allowed."
+msgstr "%s : valeur non autorisée."
+
+#: includes/functions.php:172
+msgid ""
+"The location is outside the area this platform covers. Check the coordinates"
+" (latitude is negative south of the equator)."
+msgstr ""
+"La position est hors de la zone couverte par la plateforme. Vérifiez les "
+"coordonnées (la latitude est négative au sud de l'équateur)."
+
+#: includes/functions.php:179
+msgid "Some answers need correcting."
+msgstr "Certaines réponses sont à corriger."
+
+#: includes/schema.php:31
+msgid "Yes"
+msgstr "Oui"
+
+#: includes/schema.php:32
+msgid "No"
+msgstr "Non"
+
+#: includes/schema.php:33 includes/schema.php:241
+msgid "Not sure"
+msgstr "Je ne sais pas"
+
+#: includes/schema.php:44
+msgid "Site name"
+msgstr "Nom du site"
+
+#: includes/schema.php:45
+msgid "A short name others will recognise, for example \"Ntahangwa at Gikungu\"."
+msgstr ""
+"Un nom court que d'autres reconnaîtront, par exemple « Ntahangwa à "
+"Gikungu »."
+
+#: includes/schema.php:52
+msgid "Type of water body"
+msgstr "Type de plan d'eau"
+
+#: includes/schema.php:55
+msgid "River"
+msgstr "Rivière"
+
+#: includes/schema.php:56
+msgid "Stream"
+msgstr "Ruisseau"
+
+#: includes/schema.php:57
+msgid "Lake"
+msgstr "Lac"
+
+#: includes/schema.php:58
+msgid "Pond"
+msgstr "Étang"
+
+#: includes/schema.php:59
+msgid "Canal or ditch"
+msgstr "Canal ou fossé"
+
+#: includes/schema.php:60
+msgid "Wetland"
+msgstr "Zone humide"
+
+#: includes/schema.php:61 includes/schema.php:202
+msgid "Other"
+msgstr "Autre"
+
+#: includes/schema.php:91
+msgid "GPS accuracy (m)"
+msgstr "Précision GPS (m)"
+
+#: includes/schema.php:99
+msgid "How was the location found?"
+msgstr "Comment la position a-t-elle été obtenue ?"
+
+#: includes/schema.php:101
+msgid "Phone GPS"
+msgstr "GPS du téléphone"
+
+#: includes/schema.php:102
+msgid "Picked on the map"
+msgstr "Choisie sur la carte"
+
+#: includes/schema.php:103
+msgid "Typed in"
+msgstr "Saisie à la main"
+
+#: includes/schema.php:110
+msgid "When and who"
+msgstr "Quand et qui"
+
+#: includes/schema.php:121
+msgid "Time"
+msgstr "Heure"
+
+#: includes/schema.php:126
+msgid "Number of people taking part"
+msgstr "Nombre de participants"
+
+#: includes/schema.php:134
+msgid "Group or campaign"
+msgstr "Groupe ou campagne"
+
+#: includes/schema.php:135
+msgid ""
+"Optional. A school, club or campaign name. Please do not enter personal "
+"names."
+msgstr ""
+"Facultatif. Nom d'une école, d'un club ou d'une campagne. N'indiquez pas de "
+"noms de personnes."
+
+#: includes/schema.php:142
+msgid "Ecology"
+msgstr "Écologie"
+
+#: includes/schema.php:147
+msgid "Algae visible?"
+msgstr "Algues visibles ?"
+
+#: includes/schema.php:149 includes/schema.php:160 includes/schema.php:170
+#: includes/schema.php:186 includes/schema.php:238
+msgid "None"
+msgstr "Néant"
+
+#: includes/schema.php:150 includes/schema.php:161 includes/schema.php:171
+msgid "Some"
+msgstr "Un peu"
+
+#: includes/schema.php:151 includes/schema.php:162
+msgid "Abundant"
+msgstr "Abondantes"
+
+#: includes/schema.php:152
+msgid "Bloom or scum on the surface"
+msgstr "Prolifération ou écume en surface"
+
+#: includes/schema.php:158
+msgid "Floating or emergent plants (for example water hyacinth)?"
+msgstr "Plantes flottantes ou émergentes (par exemple jacinthe d'eau) ?"
+
+#: includes/schema.php:168
+msgid "Litter in or beside the water?"
+msgstr "Déchets dans l'eau ou sur la rive ?"
+
+#: includes/schema.php:172
+msgid "A lot"
+msgstr "Beaucoup"
+
+#: includes/schema.php:178
+msgid "Fish, birds or other wildlife seen?"
+msgstr "Poissons, oiseaux ou autres animaux observés ?"
+
+#: includes/schema.php:184
+msgid "Smell"
+msgstr "Odeur"
+
+#: includes/schema.php:187
+msgid "Earthy"
+msgstr "Terreuse"
+
+#: includes/schema.php:188
+msgid "Sewage"
+msgstr "D'égout"
+
+#: includes/schema.php:189
+msgid "Chemical or oily"
+msgstr "Chimique ou huileuse"
+
+#: includes/schema.php:190
+msgid "Rotten"
+msgstr "Putride"
+
+#: includes/schema.php:196
+msgid "Water colour"
+msgstr "Couleur de l'eau"
+
+#: includes/schema.php:198
+msgid "Clear"
+msgstr "Claire"
+
+#: includes/schema.php:199
+msgid "Green"
+msgstr "Verte"
+
+#: includes/schema.php:200
+msgid "Brown"
+msgstr "Brune"
+
+#: includes/schema.php:201
+msgid "Grey"
+msgstr "Grise"
+
+#: includes/schema.php:209
+msgid "Hydrology"
+msgstr "Hydrologie"
+
+#: includes/schema.php:214
+msgid "Flow"
+msgstr "Courant"
+
+#: includes/schema.php:216
+msgid "Still"
+msgstr "Nul"
+
+#: includes/schema.php:217
+msgid "Slow"
+msgstr "Lent"
+
+#: includes/schema.php:218
+msgid "Moderate"
+msgstr "Modéré"
+
+#: includes/schema.php:219
+msgid "Fast"
+msgstr "Rapide"
+
+#: includes/schema.php:225
+msgid "Water level"
+msgstr "Niveau de l'eau"
+
+#: includes/schema.php:227
+msgid "Low"
+msgstr "Bas"
+
+#: includes/schema.php:228
+msgid "Normal"
+msgstr "Normal"
+
+#: includes/schema.php:229
+msgid "High"
+msgstr "Haut"
+
+#: includes/schema.php:230
+msgid "Flooding"
+msgstr "Crue"
+
+#: includes/schema.php:236
+msgid "Rain in the past 48 hours?"
+msgstr "Pluie au cours des dernières 48 heures ?"
+
+#: includes/schema.php:239
+msgid "Light"
+msgstr "Faible"
+
+#: includes/schema.php:240
+msgid "Heavy"
+msgstr "Forte"
+
+#: includes/schema.php:248
+msgid "Nutrients (test kit)"
+msgstr "Nutriments (kit de test)"
+
+#: includes/schema.php:249
+msgid ""
+"Choose the colour class that matches the kit. Leave blank if not measured."
+msgstr ""
+"Choisissez la classe de couleur correspondant au kit. Laissez vide si la "
+"mesure n'a pas été faite."
+
+#: includes/schema.php:254
+msgid "Nitrate (NO3-N), mg/l"
+msgstr "Nitrate (NO3-N), mg/l"
+
+#: includes/schema.php:257
+msgid "below 0.2"
+msgstr "moins de 0.2"
+
+#: includes/schema.php:263
+msgid "above 10"
+msgstr "plus de 10"
+
+#: includes/schema.php:272
+msgid "below 0.02"
+msgstr "moins de 0.02"
+
+#: includes/schema.php:278
+msgid "above 1"
+msgstr "plus de 1"
+
+#: includes/schema.php:285
+msgid "Turbidity"
+msgstr "Turbidité"
+
+#: includes/schema.php:286
+msgid ""
+"Secchi tube, as in the FreshWater Watch app: choose below 14 or above 240, "
+"or enter the value you read on the tube."
+msgstr ""
+"Tube de Secchi, comme dans l'application FreshWater Watch : choisissez moins"
+" de 14 ou plus de 240, ou saisissez la valeur lue sur le tube."
+
+#: includes/schema.php:291
+msgid "Water quality: Secchi tube (turbidity), NTU"
+msgstr "Qualité de l'eau : tube de Secchi (turbidité), NTU"
+
+#: includes/schema.php:295
+msgid "below 14"
+msgstr "moins de 14"
+
+#: includes/schema.php:296
+msgid "above 240"
+msgstr "plus de 240"
+
+#: includes/schema.php:297
+msgid "Enter result"
+msgstr "Saisir le résultat"
+
+#: includes/schema.php:303
+msgid "Turbidity result, NTU"
+msgstr "Résultat de turbidité, NTU"
+
+#: includes/schema.php:304
+msgid "A value from 14 to 240, read on the tube."
+msgstr "Une valeur de 14 à 240, lue sur le tube."
+
+#: includes/schema.php:314
+msgid "Photo and notes"
+msgstr "Photo et notes"
+
+#: includes/schema.php:319
+msgid "Photo of the site"
+msgstr "Photo du site"
+
+#: includes/schema.php:320
+msgid ""
+"Photograph the water, not people. Location data are removed from the photo."
+msgstr ""
+"Photographiez l'eau, pas les personnes. Les données de localisation sont "
+"retirées de la photo."
+
+#: includes/schema.php:325
+msgid "Notes"
+msgstr "Notes"

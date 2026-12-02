@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "FreWA (Freshwater Africa): a WordPress plugin for community freshwater monitoring"
+version: 1.3.0
+date-released: 2026-12-01
+license: GPL-2.0-or-later
+repository-code: "https://github.com/[organisation]/csa-frewa"
+url: "https://citizenscienceafrica.org/frewa/"
+keywords: [citizen science, freshwater quality, FreshWater Watch, Burundi, Lake Tanganyika, WordPress]
+authors:
+  - family-names: Barutwanayo
+    given-names: Johnson
+    affiliation: Citizen Science Africa
+  - family-names: Genderukuri
+    given-names: Gianni
+    affiliation: Citizen Science Africa
+  - family-names: Irisa
+    given-names: Eunice
+    affiliation: 1000001 Labs
+  - family-names: Spyker
+    given-names: Abby
+    affiliation: Northwest Media Collective
+  - family-names: Nahimana
+    given-names: Francine
+    affiliation: Citizen Science Africa
+  - family-names: Benimana
+    given-names: Citizen Heaven
+    affiliation: Citizen Science Africa
+  - family-names: Ceccaroni
+    given-names: Luigi
+    affiliation: Citizen Science Africa

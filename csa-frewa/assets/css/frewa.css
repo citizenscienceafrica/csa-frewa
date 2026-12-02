@@ -1,0 +1,148 @@
+/* FreWA front end. Inherits the theme's fonts; colours via custom properties so the theme can override them. */
+.frewa {
+	--frewa-navy: #0C3B57;
+	--frewa-accent: #2a78d6;
+	--frewa-border: #d5dde3;
+	--frewa-muted: #5b6b77;
+	--frewa-bg-soft: #f3f6f8;
+	--frewa-error: #b3261e;
+	--frewa-ok: #1e7b4a;
+	--frewa-radius: 8px;
+	box-sizing: border-box;
+}
+.frewa *, .frewa *::before, .frewa *::after { box-sizing: inherit; }
+.frewa [hidden] { display: none !important; }
+
+/* Buttons */
+.frewa .frewa-button {
+	display: inline-block; padding: .7em 1.2em; border-radius: var(--frewa-radius);
+	background: var(--frewa-navy); color: #fff; border: 1px solid var(--frewa-navy);
+	font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; line-height: 1.2;
+}
+.frewa .frewa-button:hover, .frewa .frewa-button:focus-visible { background: #0a2f45; color: #fff; }
+.frewa .frewa-button-secondary { background: #fff; color: var(--frewa-navy); }
+.frewa .frewa-button-secondary:hover, .frewa .frewa-button-secondary:focus-visible { background: var(--frewa-bg-soft); color: var(--frewa-navy); }
+.frewa .frewa-button:disabled { opacity: .45; cursor: default; }
+.frewa .frewa-link { background: none; border: 0; padding: 0; color: var(--frewa-accent); text-decoration: underline; cursor: pointer; font: inherit; }
+.frewa :focus-visible { outline: 3px solid var(--frewa-accent); outline-offset: 2px; }
+
+.frewa .frewa-badge { display: inline-block; font-size: .75em; padding: .1em .5em; border-radius: 999px; background: #fff4d6; color: #6b4e00; font-weight: 600; vertical-align: middle; }
+.frewa .frewa-swatch { display: inline-block; width: .9em; height: .9em; border-radius: 50%; margin-right: .4em; vertical-align: -.1em; border: 1px solid rgba(0,0,0,.15); }
+
+/* Language switcher */
+.frewa-lang ul { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; justify-content: flex-end; }
+.frewa-lang a { display: inline-block; padding: .35em .8em; border: 1px solid var(--frewa-border); border-radius: 999px; text-decoration: none; color: var(--frewa-navy); font-size: .9em; line-height: 1.2; }
+.frewa-lang a:hover, .frewa-lang a:focus-visible { background: var(--frewa-bg-soft); }
+.frewa-lang a[aria-current] { background: var(--frewa-navy); border-color: var(--frewa-navy); color: #fff; font-weight: 600; }
+
+/* Map */
+.frewa-map { width: 100%; border-radius: var(--frewa-radius); border: 1px solid var(--frewa-border); z-index: 0; }
+.frewa-map.frewa-map-plain { background: #e8eff4; }
+.frewa-map-note { color: var(--frewa-muted); font-size: .9em; margin: .5em 0 0; }
+.frewa-legend { background: rgba(255,255,255,.95); padding: .6em .8em; border-radius: var(--frewa-radius); font-size: 12px; line-height: 1.5; box-shadow: 0 1px 4px rgba(0,0,0,.2); color: #1d2a33; }
+.frewa-legend ul { list-style: none; margin: .3em 0 0; padding: 0; }
+.frewa-popup strong { font-size: 1.05em; color: var(--frewa-navy); }
+.frewa-popup-date { color: var(--frewa-muted); margin-bottom: .4em; }
+.frewa-popup dl { display: grid; grid-template-columns: auto 1fr; gap: .1em .8em; margin: .4em 0 0; }
+.frewa-popup dt { color: var(--frewa-muted); }
+.frewa-popup dd { margin: 0; font-weight: 600; }
+.frewa-popup-photo { width: 100%; height: auto; border-radius: 6px; margin: .3em 0; }
+.frewa-popup-notes { margin: .5em 0 0; font-style: italic; }
+
+/* Stats */
+.frewa-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.frewa-stat { border-top: 3px solid var(--frewa-navy); padding-top: .6rem; }
+.frewa-stat-n { display: block; font-size: 2rem; font-weight: 700; color: var(--frewa-navy); line-height: 1.1; }
+.frewa-stat-l { color: var(--frewa-muted); }
+
+/* Latest */
+.frewa-latest { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.frewa-card { border: 1px solid var(--frewa-border); border-radius: var(--frewa-radius); overflow: hidden; background: #fff; }
+.frewa-card img, .frewa-card-swatch { display: block; width: 100%; height: 140px; object-fit: cover; }
+.frewa-card-body { padding: .8rem 1rem; }
+.frewa-card h4 { margin: 0 0 .2rem; color: var(--frewa-navy); }
+.frewa-card p { margin: .2rem 0; }
+.frewa-card-date { color: var(--frewa-muted); font-size: .9em; }
+
+/* Records */
+.frewa-filters { display: flex; flex-wrap: wrap; gap: .8rem; align-items: flex-end; margin-bottom: 1rem; }
+.frewa-filters label { display: flex; flex-direction: column; font-size: .9em; gap: .2rem; }
+.frewa-filters input, .frewa-filters select { padding: .5em; border: 1px solid var(--frewa-border); border-radius: 6px; font: inherit; }
+.frewa-filters .frewa-csv { margin-left: auto; }
+.frewa-records-count { color: var(--frewa-muted); }
+.frewa-table-wrap { overflow-x: auto; }
+.frewa-table { width: 100%; border-collapse: collapse; font-size: .95em; }
+.frewa-table th, .frewa-table td { text-align: left; padding: .55em .6em; border-bottom: 1px solid var(--frewa-border); vertical-align: top; }
+.frewa-table th { color: var(--frewa-navy); white-space: nowrap; background: var(--frewa-bg-soft); }
+.frewa-table .frewa-site { font-weight: 600; }
+.frewa-table .frewa-sub { color: var(--frewa-muted); font-size: .9em; }
+.frewa-table td:first-child { white-space: nowrap; }
+.frewa-detail-row td { background: var(--frewa-bg-soft); }
+.frewa-detail { display: grid; grid-template-columns: max-content 1fr; gap: .2em 1em; margin: 0; }
+.frewa-detail dt { color: var(--frewa-muted); }
+.frewa-detail dd { margin: 0; }
+.frewa-detail-photo { max-width: 260px; border-radius: 6px; margin-top: .6em; }
+@media (max-width: 600px) {
+	.frewa-table thead { display: none; }
+	.frewa-table tr:not(.frewa-detail-row) { display: grid; grid-template-columns: 1fr auto; border-bottom: 1px solid var(--frewa-border); padding: .6em 0; }
+	.frewa-table tr:not(.frewa-detail-row) td { border: 0; padding: .15em .4em; white-space: normal; }
+	.frewa-table td:nth-child(2) { grid-column: 1 / -1; order: -1; }
+	.frewa-table td[data-label] { grid-column: 1 / -1; }
+	.frewa-table td[data-label]::before { content: attr(data-label) ": "; color: var(--frewa-muted); }
+	.frewa-table td:first-child { color: var(--frewa-muted); }
+	.frewa-filters label, .frewa-filters .frewa-csv { width: 100%; margin-left: 0; }
+	.frewa-filters .frewa-csv { text-align: center; }
+	.frewa-detail { grid-template-columns: 1fr; }
+	.frewa-detail dd { margin-bottom: .3em; }
+}
+.frewa-pager { display: flex; gap: 1rem; align-items: center; margin-top: 1rem; }
+.frewa-licence { color: var(--frewa-muted); font-size: .85em; margin-top: 1rem; }
+
+/* Form */
+.frewa-form-wrap { max-width: 720px; }
+.frewa-connection:not(:empty) { padding: .7em 1em; border-radius: var(--frewa-radius); margin-bottom: 1rem; background: #fff4d6; color: #6b4e00; }
+.frewa-group { border: 1px solid var(--frewa-border); border-radius: var(--frewa-radius); padding: 1rem 1.2rem 1.2rem; margin: 0 0 1.2rem; }
+.frewa-group > legend { font-weight: 700; color: var(--frewa-navy); padding: 0 .4em; font-size: 1.1em; }
+.frewa-intro { margin-top: 0; color: var(--frewa-muted); }
+.frewa-field { margin: 0 0 1rem; display: flex; flex-direction: column; gap: .3rem; }
+.frewa-field > label, .frewa-radios > legend { font-weight: 600; }
+.frewa-field input[type=text], .frewa-field input[type=number], .frewa-field input[type=date], .frewa-field input[type=time], .frewa-field select, .frewa-field textarea {
+	width: 100%; padding: .65em .7em; border: 1px solid #9fb0bd; border-radius: 6px; font: inherit; font-size: 16px; background: #fff;
+}
+.frewa-radios { border: 0; padding: 0; margin: 0; }
+.frewa-radios > legend { padding: 0; margin-bottom: .3rem; }
+.frewa-radio { display: inline-flex; align-items: center; gap: .35em; margin: 0 1rem .4rem 0; padding: .35em .1em; min-height: 44px; }
+.frewa-radio input { width: 1.2em; height: 1.2em; }
+.frewa-help { color: var(--frewa-muted); font-size: .9em; font-weight: 400; }
+.frewa-req { color: var(--frewa-error); }
+.frewa-error { color: var(--frewa-error); font-size: .9em; }
+.frewa-error:empty { display: none; }
+.frewa-has-error input, .frewa-has-error select, .frewa-has-error textarea { border-color: var(--frewa-error); }
+.frewa-form-error { color: var(--frewa-error); font-weight: 600; }
+.frewa-locate { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; margin-bottom: .8rem; }
+.frewa-locate-status { color: var(--frewa-muted); }
+.frewa-pick-map { height: 260px; border-radius: var(--frewa-radius); border: 1px solid var(--frewa-border); margin-bottom: .3rem; z-index: 0; }
+.frewa-group-location .frewa-field { display: inline-flex; width: calc(50% - .5rem); vertical-align: top; }
+.frewa-group-location .frewa-field:nth-of-type(odd) { margin-right: .8rem; }
+@media (max-width: 480px) { .frewa-group-location .frewa-field { width: 100%; margin-right: 0 !important; } }
+.frewa-photo-preview { display: flex; gap: 1rem; align-items: flex-start; }
+.frewa-photo-preview img { max-width: 180px; border-radius: 6px; }
+.frewa-hp { position: absolute !important; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.frewa-safeguard { background: var(--frewa-bg-soft); padding: .8em 1em; border-radius: var(--frewa-radius); }
+.frewa-submit { width: 100%; font-size: 1.1em; padding: .9em; }
+
+/* Outbox */
+.frewa-outbox { margin-top: 2rem; }
+.frewa-outbox h3 { color: var(--frewa-navy); }
+.frewa-outbox-list { list-style: none; margin: 0 0 1rem; padding: 0; }
+.frewa-outbox-item { border: 1px solid var(--frewa-border); border-left: 4px solid #c9a227; border-radius: var(--frewa-radius); padding: .7em 1em; margin-bottom: .6rem; }
+.frewa-outbox-item.frewa-state-uploaded { border-left-color: var(--frewa-accent); }
+.frewa-outbox-item.frewa-server-validated { border-left-color: var(--frewa-ok); }
+.frewa-outbox-item.frewa-state-invalid, .frewa-outbox-item.frewa-server-rejected { border-left-color: var(--frewa-error); }
+.frewa-outbox-date { color: var(--frewa-muted); }
+.frewa-outbox-state { font-size: .9em; }
+.frewa-outbox-error, .frewa-outbox-fielderrors { color: var(--frewa-error); font-size: .9em; }
+.frewa-outbox-actions { display: flex; gap: 1rem; margin-top: .3rem; }
+.frewa-empty { color: var(--frewa-muted); }
+
+.frewa .screen-reader-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

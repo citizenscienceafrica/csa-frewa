@@ -1,0 +1,1080 @@
+# Kirundi translation of FreWA. DRAFT: public-facing strings only, to be reviewed by a native speaker before going live. Admin strings fall back to English.
+msgid ""
+msgstr ""
+"Project-Id-Version: FreWA 1.1.0\n"
+"Language-Team: Citizen Science Africa\n"
+"Language: rn_BI\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: csa-frewa\n"
+
+#: csa-frewa.php:40
+msgid "FreWA reviewer"
+msgstr ""
+
+#: csa-frewa.php:156 includes/class-frewa-admin.php:35
+msgid "Settings"
+msgstr ""
+
+#: includes/class-frewa-admin.php:31 includes/class-frewa-admin.php:74
+msgid "FreWA observations"
+msgstr ""
+
+#: includes/class-frewa-admin.php:32 includes/class-frewa-admin.php:32
+msgid "Observations"
+msgstr "Amasuzuma"
+
+#: includes/class-frewa-admin.php:33 includes/class-frewa-admin.php:33
+#: includes/class-frewa-admin.php:75 includes/class-frewa-admin.php:143
+#: includes/class-frewa-admin.php:205
+msgid "Add observation"
+msgstr ""
+
+#: includes/class-frewa-admin.php:34 includes/class-frewa-admin.php:34
+#: includes/class-frewa-admin.php:261
+msgid "Import and export"
+msgstr ""
+
+#: includes/class-frewa-admin.php:35 includes/class-frewa-admin.php:311
+msgid "FreWA settings"
+msgstr ""
+
+#: includes/class-frewa-admin.php:48
+msgid "Review saved."
+msgstr ""
+
+#: includes/class-frewa-admin.php:49
+msgid "Observation saved."
+msgstr ""
+
+#: includes/class-frewa-admin.php:50
+msgid "Observation deleted."
+msgstr ""
+
+#: includes/class-frewa-admin.php:51
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-frewa-admin.php:52
+msgid "Campaign records imported."
+msgstr ""
+
+#: includes/class-frewa-admin.php:53
+msgid "Bulk action applied."
+msgstr ""
+
+#: includes/class-frewa-admin.php:77
+msgid ""
+"Only validated observations are public. Check each pending record against "
+"the photo, the location and the kit classes before validating."
+msgstr ""
+
+#: includes/class-frewa-admin.php:77
+msgid "Open mode: pending observations are public with an \"Unverified\" label."
+msgstr ""
+
+#: includes/class-frewa-admin.php:83 includes/class-frewa-shortcodes.php:217
+msgid "Search"
+msgstr "Rondera"
+
+#: includes/class-frewa-admin.php:90 includes/class-frewa-admin.php:120
+#: includes/class-frewa-admin.php:218 includes/class-frewa-admin.php:282
+#: includes/class-frewa-admin.php:292 includes/class-frewa-admin.php:357
+msgid "Not allowed."
+msgstr ""
+
+#: includes/class-frewa-admin.php:134 includes/class-frewa-rest.php:157
+#: includes/class-frewa-rest.php:219 includes/class-frewa-rest.php:223
+msgid "Observation not found."
+msgstr "Isuzuma ntiryabonetse."
+
+#: includes/class-frewa-admin.php:143
+#, php-format
+msgid "Observation %d"
+msgstr ""
+
+#: includes/class-frewa-admin.php:156
+msgid "Review"
+msgstr ""
+
+#: includes/class-frewa-admin.php:162
+msgid "Review note (internal)"
+msgstr ""
+
+#: includes/class-frewa-admin.php:163
+#, php-format
+msgid "Source: %1$s. Received: %2$s UTC."
+msgstr ""
+
+#: includes/class-frewa-admin.php:168
+msgid "Check the location on OpenStreetMap"
+msgstr ""
+
+#: includes/class-frewa-admin.php:205 includes/class-frewa-shortcodes.php:282
+msgid "Save observation"
+msgstr "Bika isuzuma"
+
+#: includes/class-frewa-admin.php:209
+msgid "Delete this observation permanently?"
+msgstr ""
+
+#: includes/class-frewa-admin.php:209 includes/class-frewa-admin.php:475
+msgid "Delete permanently"
+msgstr ""
+
+#: includes/class-frewa-admin.php:248
+msgid "Pending"
+msgstr "Rirarindiriye"
+
+#: includes/class-frewa-admin.php:249
+msgid "Validated"
+msgstr "Ryemejwe"
+
+#: includes/class-frewa-admin.php:250
+msgid "Rejected"
+msgstr "Ryanswe"
+
+#: includes/class-frewa-admin.php:263
+msgid "Export"
+msgstr ""
+
+#: includes/class-frewa-admin.php:264
+msgid ""
+"All records, every status, with review columns. For the public file, use the"
+" Download CSV link on the records page."
+msgstr ""
+
+#: includes/class-frewa-admin.php:265
+msgid "Download full CSV"
+msgstr ""
+
+#: includes/class-frewa-admin.php:267
+msgid "CSA campaigns, October and November 2026"
+msgstr ""
+
+#: includes/class-frewa-admin.php:268
+msgid ""
+"Imports the five FreshWater Watch campaigns on the Ntahangwa, Lake "
+"Tanganyika at Gatumba and the Rusizi as validated records. Running it again "
+"skips records already present."
+msgstr ""
+
+#: includes/class-frewa-admin.php:270
+msgid "Already imported."
+msgstr ""
+
+#: includes/class-frewa-admin.php:275
+msgid "Import CSA campaigns"
+msgstr ""
+
+#: includes/class-frewa-admin.php:316
+msgid "Publication"
+msgstr ""
+
+#: includes/class-frewa-admin.php:317
+msgid "Moderated: only validated records are public"
+msgstr ""
+
+#: includes/class-frewa-admin.php:318
+msgid ""
+"Open: new records are public at once, labelled \"Unverified\", until a "
+"reviewer validates them (default)"
+msgstr ""
+
+#: includes/class-frewa-admin.php:321
+msgid "Accepted area"
+msgstr ""
+
+#: includes/class-frewa-admin.php:322
+msgid "South"
+msgstr ""
+
+#: includes/class-frewa-admin.php:322
+msgid "West"
+msgstr ""
+
+#: includes/class-frewa-admin.php:322
+msgid "North"
+msgstr ""
+
+#: includes/class-frewa-admin.php:322
+msgid "East"
+msgstr ""
+
+#: includes/class-frewa-admin.php:325
+msgid ""
+"Decimal degrees. Submissions outside this box are refused. The default is a "
+"box around Africa and its islands, from Cape Verde to Mauritius; as a box it"
+" also takes in southern Europe and Arabia."
+msgstr ""
+
+#: includes/class-frewa-admin.php:327
+msgid "Map start view"
+msgstr ""
+
+#: includes/class-frewa-admin.php:328 includes/schema.php:73
+msgid "Latitude"
+msgstr "Latitude"
+
+#: includes/class-frewa-admin.php:329 includes/schema.php:82
+msgid "Longitude"
+msgstr "Longitude"
+
+#: includes/class-frewa-admin.php:330
+msgid "Zoom"
+msgstr ""
+
+#: includes/class-frewa-admin.php:332
+msgid "Submissions per hour per network"
+msgstr ""
+
+#: includes/class-frewa-admin.php:332
+msgid "A school group on one connection may need more. 0 turns the limit off."
+msgstr ""
+
+#: includes/class-frewa-admin.php:334
+msgid "Extra addresses for the daily pending digest"
+msgstr ""
+
+#: includes/class-frewa-admin.php:334
+msgid ""
+"Comma-separated. Administrators and users with the FreWA reviewer role "
+"receive it already."
+msgstr ""
+
+#: includes/class-frewa-admin.php:336
+msgid "Licence"
+msgstr ""
+
+#: includes/class-frewa-admin.php:337
+msgid "Citation"
+msgstr ""
+
+#: includes/class-frewa-admin.php:339
+msgid "Uninstall"
+msgstr ""
+
+#: includes/class-frewa-admin.php:339
+msgid "Delete all observations and photos when the plugin is deleted"
+msgstr ""
+
+#: includes/class-frewa-admin.php:345
+msgid "Shortcodes"
+msgstr ""
+
+#: includes/class-frewa-admin.php:346
+msgid "observation form with offline outbox"
+msgstr ""
+
+#: includes/class-frewa-admin.php:347
+msgid "public map"
+msgstr ""
+
+#: includes/class-frewa-admin.php:348
+msgid "records table and CSV download"
+msgstr ""
+
+#: includes/class-frewa-admin.php:349
+msgid "headline figures"
+msgstr ""
+
+#: includes/class-frewa-admin.php:350
+msgid "latest observations as cards"
+msgstr ""
+
+#: includes/class-frewa-admin.php:408
+msgid "FreWA: %d observation awaiting review"
+msgid_plural "FreWA: %d observations awaiting review"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-frewa-admin.php:441 includes/class-frewa-shortcodes.php:219
+msgid "All"
+msgstr "Vyose"
+
+#: includes/class-frewa-admin.php:451 includes/class-frewa-shortcodes.php:234
+#: includes/schema.php:39
+msgid "Site"
+msgstr "Ikibanza"
+
+#: includes/class-frewa-admin.php:452 includes/class-frewa-shortcodes.php:233
+#: includes/schema.php:115
+msgid "Date"
+msgstr "Itariki"
+
+#: includes/class-frewa-admin.php:453 includes/class-frewa-shortcodes.php:218
+msgid "Water body"
+msgstr "Ubwoko bw'amazi"
+
+#: includes/class-frewa-admin.php:454
+msgid "Nitrate / phosphate, mg/l"
+msgstr ""
+
+#: includes/class-frewa-admin.php:455 includes/schema.php:68
+msgid "Location"
+msgstr "Aho biri"
+
+#: includes/class-frewa-admin.php:456 includes/class-frewa-shortcodes.php:109
+msgid "Photo"
+msgstr "Ifoto"
+
+#: includes/class-frewa-admin.php:457
+msgid "Status"
+msgstr "Uko rimeze"
+
+#: includes/class-frewa-admin.php:458
+msgid "Received (UTC)"
+msgstr ""
+
+#: includes/class-frewa-admin.php:472 includes/class-frewa-admin.php:541
+msgid "Validate"
+msgstr ""
+
+#: includes/class-frewa-admin.php:473 includes/class-frewa-admin.php:541
+msgid "Reject"
+msgstr ""
+
+#: includes/class-frewa-admin.php:474
+msgid "Return to pending"
+msgstr ""
+
+#: includes/class-frewa-admin.php:501
+#, php-format
+msgid "Bulk action applied to %d observations."
+msgstr ""
+
+#: includes/class-frewa-admin.php:531
+msgid "No observations here."
+msgstr ""
+
+#: includes/class-frewa-admin.php:540
+msgid "Open"
+msgstr ""
+
+#: includes/class-frewa-rest.php:160
+msgid ""
+"Only the device that submitted this observation, or a reviewer, can change "
+"it."
+msgstr ""
+"Igikoresho carungitse iri suzuma canke umugenzuzi ni bo bonyene bashobora "
+"kurihindura."
+
+#: includes/class-frewa-rest.php:163
+msgid ""
+"This observation has been reviewed and can no longer be changed from the "
+"device. Please contact CSA."
+msgstr ""
+"Iri suzuma ryaragenzuwe, ntirigishobora guhindurirwa kuri iki gikoresho. "
+"Vugana na CSA."
+
+#: includes/class-frewa-rest.php:231 includes/class-frewa-rest.php:294
+msgid "Expected a JSON body."
+msgstr ""
+
+#: includes/class-frewa-rest.php:236
+msgid "Submission rejected."
+msgstr "Irungikwa ryanswe."
+
+#: includes/class-frewa-rest.php:242
+msgid "Missing or invalid client_id."
+msgstr ""
+
+#: includes/class-frewa-rest.php:245
+msgid "Missing or invalid edit token."
+msgstr ""
+
+#: includes/class-frewa-rest.php:256
+msgid "This client_id is already in use."
+msgstr ""
+
+#: includes/class-frewa-rest.php:260
+msgid ""
+"Too many submissions from this network in the past hour. Your observation is"
+" kept on this device and will be sent later."
+msgstr ""
+"Hararungitswe amasuzuma menshi cane kuri uyu murongo mu isaha iheze. Isuzuma"
+" ryawe ribitswe kuri iki gikoresho, rizorungikwa mu nyuma."
+
+#: includes/class-frewa-rest.php:280
+msgid "The observation could not be saved. Please try again later."
+msgstr "Isuzuma ntiryashoboye kubikwa. Subira ugerageze mu nyuma."
+
+#: includes/class-frewa-rest.php:329
+msgid "Too many uploads from this network in the past hour."
+msgstr "Hararungitswe ibintu vyinshi cane kuri uyu murongo mu isaha iheze."
+
+#: includes/class-frewa-rest.php:334
+msgid "No photo received."
+msgstr "Nta foto yashitse."
+
+#: includes/class-frewa-rest.php:338
+msgid "The photo is larger than 8 MB."
+msgstr "Ifoto irarenza 8 MB."
+
+#: includes/class-frewa-rest.php:342
+msgid "The file is not a JPEG, PNG or WebP image."
+msgstr "Iyi dosiye si ifoto ya JPEG, PNG canke WebP."
+
+#: includes/class-frewa-rest.php:372
+#, php-format
+msgid "FreWA observation %d"
+msgstr ""
+
+#: includes/class-frewa-rest.php:378
+msgid "The photo could not be stored."
+msgstr "Ifoto ntiyashoboye kubikwa."
+
+#: includes/class-frewa-rest.php:398
+msgid "The server cannot process images (GD missing)."
+msgstr ""
+
+#: includes/class-frewa-rest.php:402
+msgid "The image could not be read."
+msgstr "Ifoto ntiyashoboye gusomwa."
+
+#: includes/class-frewa-shortcodes.php:78
+msgid "No observations yet."
+msgstr "Nta suzuma rirahari."
+
+#: includes/class-frewa-shortcodes.php:79
+msgid ""
+"Observations could not be loaded. Check your connection and reload the page."
+msgstr ""
+"Amasuzuma ntiyashoboye kuboneka. Raba ko uri ku murongo, hanyuma usubire "
+"ufungure uru rupapuro."
+
+#: includes/class-frewa-shortcodes.php:80 includes/schema.php:269
+msgid "Phosphate (PO4-P), mg/l"
+msgstr "Fosifate (PO4-P), mg/l"
+
+#: includes/class-frewa-shortcodes.php:81
+msgid "not measured"
+msgstr "ntivyapimwe"
+
+#: includes/class-frewa-shortcodes.php:82
+msgid "Unverified"
+msgstr "Ritaremezwa"
+
+#: includes/class-frewa-shortcodes.php:83
+#: includes/class-frewa-shortcodes.php:237
+msgid "Details"
+msgstr "Ibisobanuro"
+
+#: includes/class-frewa-shortcodes.php:84
+msgid "The base map could not load. Points are shown without it."
+msgstr "Ikarata y'inyuma ntiyashoboye kuboneka. Uduce turerekanwa tutayifise."
+
+#: includes/class-frewa-shortcodes.php:85
+msgid "Saved on this device."
+msgstr "Ribitswe kuri iki gikoresho."
+
+#: includes/class-frewa-shortcodes.php:86
+msgid "Waiting to upload"
+msgstr "Rirarindiriye kurungikwa"
+
+#: includes/class-frewa-shortcodes.php:87
+msgid "Uploading…"
+msgstr "Ririko rirarungikwa…"
+
+#: includes/class-frewa-shortcodes.php:88
+msgid "Uploaded, awaiting review"
+msgstr "Ryarungitswe, rirarindiriye kugenzurwa"
+
+#: includes/class-frewa-shortcodes.php:89
+msgid "Uploaded"
+msgstr "Ryarungitswe"
+
+#: includes/class-frewa-shortcodes.php:90
+msgid "Validated, on the map"
+msgstr "Ryemejwe, riri ku karata"
+
+#: includes/class-frewa-shortcodes.php:91
+msgid "Not accepted by the reviewer"
+msgstr "Umugenzuzi ntiyaryemeye"
+
+#: includes/class-frewa-shortcodes.php:92
+msgid "Needs correcting"
+msgstr "Rikeneye gukosorwa"
+
+#: includes/class-frewa-shortcodes.php:93
+msgid ""
+"You are offline. Observations will upload when the connection returns and "
+"this page is open."
+msgstr ""
+"Nturi ku murongo. Amasuzuma azorungikwa umurongo ugarutse, uru rupapuro "
+"rugifunguye."
+
+#: includes/class-frewa-shortcodes.php:94
+msgid "Online"
+msgstr "Uri ku murongo"
+
+#: includes/class-frewa-shortcodes.php:95
+msgid "Finding your location…"
+msgstr "Turiko turarondera aho uri…"
+
+#: includes/class-frewa-shortcodes.php:96
+msgid ""
+"Location not available. Pick the point on the map or type the coordinates."
+msgstr ""
+"Aho uri ntihabonetse. Hitamwo ikibanza ku karata canke wandike ibipimo "
+"vyaho."
+
+#: includes/class-frewa-shortcodes.php:97
+#, php-format
+msgid "Accuracy about %s m"
+msgstr "Ukuri nk'imetero %s"
+
+#: includes/class-frewa-shortcodes.php:98
+msgid "Please correct the highlighted answers."
+msgstr "Kosora inyishu zerekanywe."
+
+#: includes/class-frewa-shortcodes.php:99
+msgid ""
+"Remove this observation from this device? If it has been uploaded and is "
+"still pending, it will also be deleted from the platform."
+msgstr ""
+"Ukuye iri suzuma kuri iki gikoresho? Niba ryararungitswe rikaba "
+"rikirindiriye, rizokurwa no ku rubuga."
+
+#: includes/class-frewa-shortcodes.php:100
+msgid "Remove"
+msgstr "Kuraho"
+
+#: includes/class-frewa-shortcodes.php:101
+msgid "Correct"
+msgstr "Kosora"
+
+#: includes/class-frewa-shortcodes.php:102
+msgid "No observations saved on this device yet."
+msgstr "Nta suzuma rirabikwa kuri iki gikoresho."
+
+#: includes/class-frewa-shortcodes.php:103
+msgid ""
+"This browser cannot store observations offline. Submit while connected."
+msgstr ""
+"Iyi mburabuzi ntishobora kubika amasuzuma utari ku murongo. Rungika uri ku "
+"murongo."
+
+#: includes/class-frewa-shortcodes.php:104
+#, php-format
+msgid "%s records"
+msgstr "Amasuzuma %s"
+
+#: includes/class-frewa-shortcodes.php:105
+msgid "Previous"
+msgstr "Ibibanza"
+
+#: includes/class-frewa-shortcodes.php:106
+msgid "Next"
+msgstr "Ibikurikira"
+
+#: includes/class-frewa-shortcodes.php:107
+#, php-format
+msgid "Page %1$s of %2$s"
+msgstr "Urupapuro %1$s kuri %2$s"
+
+#: includes/class-frewa-shortcodes.php:108
+#: includes/class-frewa-shortcodes.php:197
+msgid "none yet"
+msgstr "nta na rimwe"
+
+#: includes/class-frewa-shortcodes.php:110
+msgid "This point is outside the area the platform covers."
+msgstr "Iki kibanza kiri hanze y'akarere uru rubuga rukurikirana."
+
+#: includes/class-frewa-shortcodes.php:159
+msgid "Language"
+msgstr "Ururimi"
+
+#: includes/class-frewa-shortcodes.php:184
+msgid "Map of freshwater observations"
+msgstr "Ikarata y'amasuzuma y'amazi meza"
+
+#: includes/class-frewa-shortcodes.php:194
+msgid "observations"
+msgstr "amasuzuma"
+
+#: includes/class-frewa-shortcodes.php:195
+msgid "sites"
+msgstr "ibibanza"
+
+#: includes/class-frewa-shortcodes.php:196
+msgid "participations"
+msgstr "ukwitaba"
+
+#: includes/class-frewa-shortcodes.php:197
+msgid "latest observation"
+msgstr "isuzuma riheruka"
+
+#: includes/class-frewa-shortcodes.php:217
+msgid "Site, group or notes"
+msgstr "Ikibanza, umugwi canke ivyandiko"
+
+#: includes/class-frewa-shortcodes.php:225
+msgid "From"
+msgstr "Kuva"
+
+#: includes/class-frewa-shortcodes.php:226
+msgid "To"
+msgstr "Gushika"
+
+#: includes/class-frewa-shortcodes.php:227
+msgid "Download CSV"
+msgstr "Kuramwo CSV"
+
+#: includes/class-frewa-shortcodes.php:235
+msgid "Nitrate, mg/l"
+msgstr "Nitrate, mg/l"
+
+#: includes/class-frewa-shortcodes.php:236
+msgid "Phosphate, mg/l"
+msgstr "Fosifate, mg/l"
+
+#: includes/class-frewa-shortcodes.php:242
+msgid "Records pages"
+msgstr "Impapuro z'amasuzuma"
+
+#: includes/class-frewa-shortcodes.php:243
+#, php-format
+msgid ""
+"Records are published under %s. Please cite Citizen Science Africa when you "
+"reuse them."
+msgstr ""
+"Amasuzuma asohowe ku ruhushya %s. Mu gihe uyakoresha, vuga Citizen Science "
+"Africa."
+
+#: includes/class-frewa-shortcodes.php:266
+msgid "Use my current location"
+msgstr "Koresha aho ndi ubu"
+
+#: includes/class-frewa-shortcodes.php:269
+msgid "Tap the map to set the location"
+msgstr "Kanda ku karata kugira werekane ikibanza"
+
+#: includes/class-frewa-shortcodes.php:270
+msgid "Or tap the map to place the point. You can drag the marker."
+msgstr ""
+"Canke ukande ku karata kugira ushiremwo akadomo. Ushobora kwimura "
+"ikimenyetso."
+
+#: includes/class-frewa-shortcodes.php:279
+msgid "Leave this empty"
+msgstr "Ntugire ico wandika ng'aha"
+
+#: includes/class-frewa-shortcodes.php:280
+msgid ""
+"Stay safe at the water: work in pairs, keep away from steep or slippery "
+"banks and fast water, and wash your hands after sampling."
+msgstr ""
+"Wiyubare ku mazi: korera mu babiri, irinde inkombe zihanamye canke zinyerera"
+" n'amazi atemba cane, kandi woze amaboko umaze gufata ingero."
+
+#: includes/class-frewa-shortcodes.php:283
+msgid ""
+"Observations are saved on your phone first and uploaded when you are online."
+" A CSA reviewer checks each one before it appears on the public map."
+msgstr ""
+"Amasuzuma abanza kubikwa kuri terefone yawe, hanyuma akarungikwa uri ku "
+"murongo. Umugenzuzi wa CSA asuzuma rimwe rimwe imbere y'uko riboneka ku "
+"karata."
+
+#: includes/class-frewa-shortcodes.php:283
+msgid ""
+"Observations are saved on your phone first and uploaded when you are online."
+" They appear on the public map at once, marked \"Unverified\" until a CSA "
+"reviewer has checked them."
+msgstr ""
+"Amasuzuma abanza kubikwa kuri terefone yawe, hanyuma akarungikwa uri ku "
+"murongo. Aca aboneka ku karata, yanditseko \"Ritaremezwa\" gushika "
+"umugenzuzi wa CSA ayasuzumye."
+
+#: includes/class-frewa-shortcodes.php:286
+msgid "Observations on this device"
+msgstr "Amasuzuma ari kuri iki gikoresho"
+
+#: includes/class-frewa-shortcodes.php:288
+msgid "Upload now"
+msgstr "Rungika ubu"
+
+#: includes/class-frewa-shortcodes.php:335
+msgid "Choose…"
+msgstr "Hitamwo…"
+
+#: includes/class-frewa-shortcodes.php:350
+msgid "Remove photo"
+msgstr "Kuraho ifoto"
+
+#: includes/functions.php:82 includes/functions.php:161
+#, php-format
+msgid "%s is required."
+msgstr "%s: birakenewe."
+
+#: includes/functions.php:96
+#, php-format
+msgid "%1$s must be %2$d characters or fewer."
+msgstr "%1$s: ntibirenze indome %2$d."
+
+#: includes/functions.php:105
+#, php-format
+msgid "%s must be a number."
+msgstr "%s: andika igiharuro."
+
+#: includes/functions.php:111
+#, php-format
+msgid "%s is out of range."
+msgstr "%s: igiharuro kiri hanze y'imbibe."
+
+#: includes/functions.php:120
+msgid "Date must be in the form YYYY-MM-DD."
+msgstr "Itariki yandikwa uku: UMWAKA-UKWEZI-UMUSI (YYYY-MM-DD)."
+
+#: includes/functions.php:125
+msgid "Date cannot be in the future."
+msgstr "Itariki ntishobora kuba iy'ejo hazoza."
+
+#: includes/functions.php:129
+msgid "Date is too far in the past."
+msgstr "Itariki ni iya kera cane."
+
+#: includes/functions.php:137
+msgid "Time must be in the form HH:MM."
+msgstr "Isaha yandikwa uku: HH:MM."
+
+#: includes/functions.php:147
+#, php-format
+msgid "%s has a value that is not allowed."
+msgstr "%s: inyishu itemewe."
+
+#: includes/functions.php:172
+msgid ""
+"The location is outside the area this platform covers. Check the coordinates"
+" (latitude is negative south of the equator)."
+msgstr ""
+"Iki kibanza kiri hanze y'akarere uru rubuga rukurikirana. Raba ibipimo vyaho"
+" (latitude iba ari munsi ya zero mu bumanuko bwa ekwateri)."
+
+#: includes/functions.php:179
+msgid "Some answers need correcting."
+msgstr "Hari inyishu zikeneye gukosorwa."
+
+#: includes/schema.php:31
+msgid "Yes"
+msgstr "Ego"
+
+#: includes/schema.php:32
+msgid "No"
+msgstr "Oya"
+
+#: includes/schema.php:33 includes/schema.php:241
+msgid "Not sure"
+msgstr "Sinzi neza"
+
+#: includes/schema.php:44
+msgid "Site name"
+msgstr "Izina ry'ikibanza"
+
+#: includes/schema.php:45
+msgid "A short name others will recognise, for example \"Ntahangwa at Gikungu\"."
+msgstr "Izina rigufi abandi bazomenya, nk'akarorero \"Ntahangwa i Gikungu\"."
+
+#: includes/schema.php:52
+msgid "Type of water body"
+msgstr "Ubwoko bw'amazi"
+
+#: includes/schema.php:55
+msgid "River"
+msgstr "Uruzi"
+
+#: includes/schema.php:56
+msgid "Stream"
+msgstr "Akagezi"
+
+#: includes/schema.php:57
+msgid "Lake"
+msgstr "Ikiyaga"
+
+#: includes/schema.php:58
+msgid "Pond"
+msgstr "Ikidendezi"
+
+#: includes/schema.php:59
+msgid "Canal or ditch"
+msgstr "Umuferege canke umwobo"
+
+#: includes/schema.php:60
+msgid "Wetland"
+msgstr "Igishanga"
+
+#: includes/schema.php:61 includes/schema.php:202
+msgid "Other"
+msgstr "Ibindi"
+
+#: includes/schema.php:91
+msgid "GPS accuracy (m)"
+msgstr "Ukuri kwa GPS (m)"
+
+#: includes/schema.php:99
+msgid "How was the location found?"
+msgstr "Ikibanza wakironse gute?"
+
+#: includes/schema.php:101
+msgid "Phone GPS"
+msgstr "GPS ya terefone"
+
+#: includes/schema.php:102
+msgid "Picked on the map"
+msgstr "Nagitoye ku karata"
+
+#: includes/schema.php:103
+msgid "Typed in"
+msgstr "Nacanditse"
+
+#: includes/schema.php:110
+msgid "When and who"
+msgstr "Ryari kandi na nde"
+
+#: includes/schema.php:121
+msgid "Time"
+msgstr "Isaha"
+
+#: includes/schema.php:126
+msgid "Number of people taking part"
+msgstr "Igitigiri c'abitavye"
+
+#: includes/schema.php:134
+msgid "Group or campaign"
+msgstr "Umugwi canke igikorwa"
+
+#: includes/schema.php:135
+msgid ""
+"Optional. A school, club or campaign name. Please do not enter personal "
+"names."
+msgstr ""
+"Si itegeko. Izina ry'ishure, ry'umugwi canke ry'igikorwa. Ntiwandike amazina"
+" y'abantu."
+
+#: includes/schema.php:142
+msgid "Ecology"
+msgstr "Ibidukikije"
+
+#: includes/schema.php:147
+msgid "Algae visible?"
+msgstr "Hari ibirebe bibonekana?"
+
+#: includes/schema.php:149 includes/schema.php:160 includes/schema.php:170
+#: includes/schema.php:186 includes/schema.php:238
+msgid "None"
+msgstr "Nta na kimwe"
+
+#: includes/schema.php:150 includes/schema.php:161 includes/schema.php:171
+msgid "Some"
+msgstr "Bike"
+
+#: includes/schema.php:151 includes/schema.php:162
+msgid "Abundant"
+msgstr "Vyinshi"
+
+#: includes/schema.php:152
+msgid "Bloom or scum on the surface"
+msgstr "Ibirebe vyinshi canke ifuro hejuru"
+
+#: includes/schema.php:158
+msgid "Floating or emergent plants (for example water hyacinth)?"
+msgstr "Ibimera bireremba canke bisohoka mu mazi (nk'akarorero amarebe)?"
+
+#: includes/schema.php:168
+msgid "Litter in or beside the water?"
+msgstr "Hari imyanda mu mazi canke ku nkombe?"
+
+#: includes/schema.php:172
+msgid "A lot"
+msgstr "Myinshi"
+
+#: includes/schema.php:178
+msgid "Fish, birds or other wildlife seen?"
+msgstr "Hari amafi, inyoni canke ibindi bikoko vyabonetse?"
+
+#: includes/schema.php:184
+msgid "Smell"
+msgstr "Akanuka"
+
+#: includes/schema.php:187
+msgid "Earthy"
+msgstr "Nk'ivu"
+
+#: includes/schema.php:188
+msgid "Sewage"
+msgstr "Nk'umwanda"
+
+#: includes/schema.php:189
+msgid "Chemical or oily"
+msgstr "Nk'imiti canke amavuta"
+
+#: includes/schema.php:190
+msgid "Rotten"
+msgstr "Ibintu vyaboze"
+
+#: includes/schema.php:196
+msgid "Water colour"
+msgstr "Ibara ry'amazi"
+
+#: includes/schema.php:198
+msgid "Clear"
+msgstr "Atarimwo ikintu"
+
+#: includes/schema.php:199
+msgid "Green"
+msgstr "Icatsi kibisi"
+
+#: includes/schema.php:200
+msgid "Brown"
+msgstr "Ikigina"
+
+#: includes/schema.php:201
+msgid "Grey"
+msgstr "Ivu"
+
+#: includes/schema.php:209
+msgid "Hydrology"
+msgstr "Ugutemba kw'amazi"
+
+#: includes/schema.php:214
+msgid "Flow"
+msgstr "Ingene amazi atemba"
+
+#: includes/schema.php:216
+msgid "Still"
+msgstr "Ntatemba"
+
+#: includes/schema.php:217
+msgid "Slow"
+msgstr "Buhoro"
+
+#: includes/schema.php:218
+msgid "Moderate"
+msgstr "Hagati"
+
+#: includes/schema.php:219
+msgid "Fast"
+msgstr "Cane"
+
+#: includes/schema.php:225
+msgid "Water level"
+msgstr "Uburebure bw'amazi"
+
+#: includes/schema.php:227
+msgid "Low"
+msgstr "Hasi"
+
+#: includes/schema.php:228
+msgid "Normal"
+msgstr "Bisanzwe"
+
+#: includes/schema.php:229
+msgid "High"
+msgstr "Hejuru"
+
+#: includes/schema.php:230
+msgid "Flooding"
+msgstr "Yasesekaye"
+
+#: includes/schema.php:236
+msgid "Rain in the past 48 hours?"
+msgstr "Hari imvura yaguye mu masaha 48 aheze?"
+
+#: includes/schema.php:239
+msgid "Light"
+msgstr "Nkeyi"
+
+#: includes/schema.php:240
+msgid "Heavy"
+msgstr "Nyinshi"
+
+#: includes/schema.php:248
+msgid "Nutrients (test kit)"
+msgstr "Ibitunga ibimera (igikoresho co gupima)"
+
+#: includes/schema.php:249
+msgid ""
+"Choose the colour class that matches the kit. Leave blank if not measured."
+msgstr ""
+"Hitamwo ibara rihuye n'igikoresho co gupima. Ntugire ico wandika niba "
+"utapimye."
+
+#: includes/schema.php:254
+msgid "Nitrate (NO3-N), mg/l"
+msgstr "Nitrate (NO3-N), mg/l"
+
+#: includes/schema.php:257
+msgid "below 0.2"
+msgstr "munsi ya 0.2"
+
+#: includes/schema.php:263
+msgid "above 10"
+msgstr "hejuru ya 10"
+
+#: includes/schema.php:272
+msgid "below 0.02"
+msgstr "munsi ya 0.02"
+
+#: includes/schema.php:278
+msgid "above 1"
+msgstr "hejuru ya 1"
+
+#: includes/schema.php:285
+msgid "Turbidity"
+msgstr "Ukwijima kw'amazi"
+
+#: includes/schema.php:286
+msgid ""
+"Secchi tube, as in the FreshWater Watch app: choose below 14 or above 240, "
+"or enter the value you read on the tube."
+msgstr ""
+"Umuringoti wa Secchi, nk'uko biri muri porogarama ya FreshWater Watch: "
+"hitamwo munsi ya 14 canke hejuru ya 240, canke wandike igiharuro wasomye ku "
+"muringoti."
+
+#: includes/schema.php:291
+msgid "Water quality: Secchi tube (turbidity), NTU"
+msgstr "Ubwiza bw'amazi: umuringoti wa Secchi (ukwijima kw'amazi), NTU"
+
+#: includes/schema.php:295
+msgid "below 14"
+msgstr "munsi ya 14"
+
+#: includes/schema.php:296
+msgid "above 240"
+msgstr "hejuru ya 240"
+
+#: includes/schema.php:297
+msgid "Enter result"
+msgstr "Andika inyishu"
+
+#: includes/schema.php:303
+msgid "Turbidity result, NTU"
+msgstr "Igipimo c'ukwijima kw'amazi, NTU"
+
+#: includes/schema.php:304
+msgid "A value from 14 to 240, read on the tube."
+msgstr "Igiharuro kiri hagati ya 14 na 240, gisomwa ku muringoti."
+
+#: includes/schema.php:314
+msgid "Photo and notes"
+msgstr "Ifoto n'ivyandiko"
+
+#: includes/schema.php:319
+msgid "Photo of the site"
+msgstr "Ifoto y'ikibanza"
+
+#: includes/schema.php:320
+msgid ""
+"Photograph the water, not people. Location data are removed from the photo."
+msgstr ""
+"Fotora amazi, ntufotore abantu. Amakuru y'aho ifoto yafatiwe arakurwa ku "
+"foto."
+
+#: includes/schema.php:325
+msgid "Notes"
+msgstr "Ivyandiko"
